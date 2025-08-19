@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table Inputs - HTML Only</title>
+</head>
+<body>
+    <h2>HTML属性のみでInput要素の位置揃え</h2>
+    
+    <h3>1. align属性を使用</h3>
+    <table border="1" width="600">
+        <tr>
+            <th>名前</th>
+            <th>メールアドレス</th>
+            <th>電話番号</th>
+        </tr>
+        <tr align="center">
+            <td><input type="text" placeholder="名前を入力" size="20"></td>
+            <td><input type="text" placeholder="メールアドレスを入力" size="25"></td>
+            <td><input type="text" placeholder="電話番号を入力" size="15"></td>
+        </tr>
+        <tr align="center">
+            <td><input type="text" placeholder="名前を入力" size="20"></td>
+            <td><input type="text" placeholder="メールアドレスを入力" size="25"></td>
+            <td><input type="text" placeholder="電話番号を入力" size="15"></td>
+        </tr>
+    </table>
+
+    <h3>2. 固定幅のテーブルセル</h3>
+    <table border="1" width="600">
+        <tr>
+            <th width="150">名前</th>
+            <th width="250">メールアドレス</th>
+            <th width="200">電話番号</th>
+        </tr>
+        <tr>
+            <td width="150"><input type="text" placeholder="名前を入力" style="width: 90%;"></td>
+            <td width="250"><input type="text" placeholder="メールアドレスを入力" style="width: 90%;"></td>
+            <td width="200"><input type="text" placeholder="電話番号を入力" style="width: 90%;"></td>
+        </tr>
+        <tr>
+            <td width="150"><input type="text" placeholder="名前を入力" style="width: 90%;"></td>
+            <td width="250"><input type="text" placeholder="メールアドレスを入力" style="width: 90%;"></td>
+            <td width="200"><input type="text" placeholder="電話番号を入力" style="width: 90%;"></td>
+        </tr>
+    </table>
+
+    <h3>3. 中央揃えと右揃えの組み合わせ</h3>
+    <table border="1" width="600">
+        <tr>
+            <th align="center">名前</th>
+            <th align="center">メールアドレス</th>
+            <th align="right">電話番号</th>
+        </tr>
+        <tr>
+            <td align="center"><input type="text" placeholder="名前を入力" size="15"></td>
+            <td align="center"><input type="text" placeholder="メールアドレスを入力" size="20"></td>
+            <td align="right"><input type="text" placeholder="電話番号を入力" size="12"></td>
+        </tr>
+        <tr>
+            <td align="center"><input type="text" placeholder="名前を入力" size="15"></td>
+            <td align="center"><input type="text" placeholder="メールアドレスを入力" size="20"></td>
+            <td align="right"><input type="text" placeholder="電話番号を入力" size="12"></td>
+        </tr>
+    </table>
+
+    <h3>4. 混合レイアウト（テキストとinput）</h3>
+    <table border="1" width="600">
+        <tr>
+            <th width="150">項目</th>
+            <th width="300">入力欄</th>
+            <th width="150">備考</th>
+        </tr>
+        <tr>
+            <td width="150">氏名</td>
+            <td width="300"><input type="text" placeholder="氏名を入力" style="width: 95%;"></td>
+            <td width="150">必須項目</td>
+        </tr>
+        <tr>
+            <td width="150">メールアドレス</td>
+            <td width="300"><input type="text" placeholder="メールアドレスを入力" style="width: 95%;"></td>
+            <td width="150">必須項目</td>
+        </tr>
+        <tr>
+            <td width="150">電話番号</td>
+            <td width="300"><input type="text" placeholder="電話番号を入力" style="width: 95%;"></td>
+            <td width="150">任意項目</td>
+        </tr>
+    </table>
+</body>
+</html> 

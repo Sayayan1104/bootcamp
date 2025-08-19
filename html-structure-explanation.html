@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<!-- 
+    DOCTYPE宣言
+    HTML5であることを宣言する。ブラウザにHTMLのバージョンを伝える重要な宣言
+-->
+<html lang="en">
+<!-- 
+    htmlタグ（ルート要素）
+    - lang="en": 言語が英語であることを指定
+    - すべてのHTML要素はこのhtmlタグの中に含まれる
+-->
+
+<head>
+    <!-- 
+        headタグ（ヘッダー情報）
+        - ページの設定情報を格納する
+        - ユーザーには表示されない
+        - メタデータ、タイトル、CSS、JavaScriptのリンクなどを含む
+    -->
+    
+    <meta charset="UTF-8">
+    <!-- 
+        metaタグ（文字エンコーディング指定）
+        - charset="UTF-8": 文字エンコーディングをUTF-8に設定
+        - 日本語や特殊文字を正しく表示するために必要
+        - 必ずheadタグの最初に配置する
+    -->
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- 
+        metaタグ（ビューポート設定）
+        - width=device-width: ビューポートの幅をデバイスの幅に合わせる
+        - initial-scale=1.0: 初期表示時の拡大率を1.0（100%）に設定
+        - レスポンシブデザインに必須の設定
+    -->
+    
+    <title>Profile Cards</title>
+    <!-- 
+        titleタグ（ページタイトル）
+        - ブラウザのタブやブックマークに表示されるタイトル
+        - SEO（検索エンジン最適化）にも重要
+        - ページの内容を簡潔に表現する
+    -->
+    
+    <link rel="stylesheet" href="../assets/css/css-avtivity2.css">
+    <!-- 
+        linkタグ（外部CSSファイルの読み込み）
+        - rel="stylesheet": スタイルシートであることを指定
+        - href="../assets/css/css-avtivity2.css": CSSファイルのパス
+        - ../ は一つ上のディレクトリを意味する相対パス
+    -->
+</head>
+
+<body>
+    <!-- 
+        bodyタグ（本文）
+        - ユーザーに表示される実際のコンテンツを格納
+        - 見出し、段落、画像、フォームなどすべての表示要素を含む
+    -->
+    
+    <div class="container">
+        <!-- 
+            divタグ（コンテナ）
+            - class="container": CSSでスタイリングするためのクラス名
+            - ページ全体のコンテンツを包むラッパー要素
+            - レイアウトやスタイリングの基準となる
+        -->
+        
+        <h1>Profile Cards</h1>
+        <!-- 
+            h1タグ（最上位見出し）
+            - ページのメインタイトル
+            - 1ページに1つだけ使用するのがベストプラクティス
+            - SEOでも重要な要素
+        -->
+
+        <div class="profile-cards">
+            <!-- 
+                divタグ（プロフィールカードのコンテナ）
+                - class="profile-cards": 複数のカードを格納する親要素
+                - FlexboxやGridレイアウトの基準となる
+            -->
+            
+            <!-- John Doe Card -->
+            <!-- HTMLコメント：開発者向けの説明。ブラウザには表示されない -->
+            
+            <div class="profile-card">
+                <!-- 
+                    divタグ（個別のプロフィールカード）
+                    - class="profile-card": 各カードのスタイリング用クラス
+                    - 1つのプロフィール情報をまとめる単位
+                -->
+                
+                <div class="avatar-section john">
+                    <!-- 
+                        divタグ（アバターセクション）
+                        - class="avatar-section john": アバター部分のスタイリング
+                        - johnクラスでJohn Doe専用の色やスタイルを適用
+                    -->
+                    
+                    <img src="../assets/images/pippi.jpeg" alt="John Doe" class="avatar-image">
+                    <!-- 
+                        imgタグ（画像）
+                        - src="../assets/images/pippi.jpeg": 画像ファイルのパス
+                        - alt="John Doe": 画像が表示できない場合の代替テキスト（アクセシビリティ重要）
+                        - class="avatar-image": 画像のスタイリング用クラス
+                    -->
+                </div>
+                
+                <div class="card-content">
+                    <!-- 
+                        divタグ（カードの内容部分）
+                        - class="card-content": テキスト情報を格納するセクション
+                        - 名前、職業などの情報を整理して表示
+                    -->
+                    
+                    <div class="name">John Doe</div>
+                    <!-- 
+                        divタグ（名前）
+                        - class="name": 名前のスタイリング用クラス
+                        - フォントサイズや色などのスタイルを適用
+                    -->
+                    
+                    <div class="profession">Architect and Designer</div>
+                    <!-- 
+                        divタグ（職業）
+                        - class="profession": 職業のスタイリング用クラス
+                        - 名前より小さなフォントサイズで表示
+                    -->
+                </div>
+            </div>
+
+            <!-- Jane Doe Card -->
+            <!-- HTMLコメント：Jane Doeのカードであることを示す説明 -->
+            
+            <div class="profile-card">
+                <!-- 
+                    divタグ（Jane Doe用のプロフィールカード）
+                    - 上記のJohn Doeカードと同じ構造
+                    - 異なる情報（Jane Doe、Chef）を表示
+                -->
+                
+                <div class="avatar-section jane">
+                    <!-- 
+                        divタグ（Jane Doe用のアバターセクション）
+                        - class="avatar-section jane": Jane Doe専用の色やスタイル
+                        - johnとは異なる背景色やデザインを適用
+                    -->
+                    
+                    <img src="../assets/images/pippi.jpeg" alt="Jane Doe" class="avatar-image">
+                    <!-- 
+                        imgタグ（Jane Doe用の画像）
+                        - 同じ画像ファイルを使用しているが、alt属性は異なる
+                        - アクセシビリティのため、適切なalt属性を設定
+                    -->
+                </div>
+                
+                <div class="card-content">
+                    <!-- 
+                        divタグ（Jane Doeカードの内容部分）
+                        - John Doeカードと同じ構造
+                    -->
+                    
+                    <div class="name">Jane Doe</div>
+                    <!-- 
+                        divタグ（Jane Doeの名前）
+                        - John Doeと同じスタイルを適用
+                    -->
+                    
+                    <div class="profession">Chef</div>
+                    <!-- 
+                        divタグ（Jane Doeの職業）
+                        - John Doeと同じスタイルを適用
+                    -->
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
+<!-- 
+    htmlタグの終了
+    - すべてのHTML要素がここで終了
+    - ファイルの最後に配置
+--> 

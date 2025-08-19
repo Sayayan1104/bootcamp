@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aligned Form Example</title>
+</head>
+<body>
+    <h1>Please fill this survey form</h1>
+    
+    <h2>方法1: 固定幅のセルとalign属性を使用</h2>
+    <form action="" method="get">
+        <table border="1" width="600">
+            <tr>
+                <td width="200" align="right">
+                    <label for="firstname">First Name:</label>
+                </td>
+                <td width="150">
+                    <input type="text" id="firstname" size="15">
+                </td>
+                <td width="100" align="right">
+                    <label for="mi">MI:</label>
+                </td>
+                <td width="50">
+                    <input type="text" id="mi" size="3">
+                </td>
+                <td width="100" align="right">
+                    <label for="lastname">Last Name:</label>
+                </td>
+                <td width="150">
+                    <input type="text" id="lastname" size="15">
+                </td>
+            </tr>
+            <tr>
+                <td width="200" align="right">
+                    <label for="city">City:</label>
+                </td>
+                <td width="150">
+                    <input type="text" id="city" size="15">
+                </td>
+                <td width="100" align="right">
+                    <label for="state">State:</label>
+                </td>
+                <td width="50">
+                    <input type="text" id="state" size="3">
+                </td>
+                <td width="100" align="right">
+                    <label for="zip">Zip Code:</label>
+                </td>
+                <td width="150">
+                    <input type="text" id="zip" size="10">
+                </td>
+            </tr>
+        </table>
+    </form>
+
+    <h2>方法2: 2列レイアウトで揃える</h2>
+    <form action="" method="get">
+        <table border="1" width="600">
+            <tr>
+                <td width="200" align="right">
+                    <label for="firstname2">First Name:</label>
+                </td>
+                <td width="400">
+                    <input type="text" id="firstname2" style="width: 200px;">
+                </td>
+            </tr>
+            <tr>
+                <td width="200" align="right">
+                    <label for="mi2">MI:</label>
+                </td>
+                <td width="400">
+                    <input type="text" id="mi2" style="width: 50px;">
+                </td>
+            </tr>
+            <tr>
+                <td width="200" align="right">
+                    <label for="lastname2">Last Name:</label>
+                </td>
+                <td width="400">
+                    <input type="text" id="lastname2" style="width: 200px;">
+                </td>
+            </tr>
+            <tr>
+                <td width="200" align="right">
+                    <label for="city2">City:</label>
+                </td>
+                <td width="400">
+                    <input type="text" id="city2" style="width: 200px;">
+                </td>
+            </tr>
+            <tr>
+                <td width="200" align="right">
+                    <label for="state2">State:</label>
+                </td>
+                <td width="400">
+                    <input type="text" id="state2" style="width: 50px;">
+                </td>
+            </tr>
+            <tr>
+                <td width="200" align="right">
+                    <label for="zip2">Zip Code:</label>
+                </td>
+                <td width="400">
+                    <input type="text" id="zip2" style="width: 100px;">
+                </td>
+            </tr>
+        </table>
+    </form>
+
+    <h2>方法3: 3列レイアウトで均等に配置</h2>
+    <form action="" method="get">
+        <table border="1" width="600">
+            <tr>
+                <td width="200" align="right">
+                    <label for="firstname3">First Name:</label>
+                </td>
+                <td width="200" align="center">
+                    <input type="text" id="firstname3" size="15">
+                </td>
+                <td width="200" align="right">
+                    <label for="mi3">MI:</label>
+                </td>
+                <td width="100" align="center">
+                    <input type="text" id="mi3" size="3">
+                </td>
+                <td width="200" align="right">
+                    <label for="lastname3">Last Name:</label>
+                </td>
+                <td width="200" align="center">
+                    <input type="text" id="lastname3" size="15">
+                </td>
+            </tr>
+            <tr>
+                <td width="200" align="right">
+                    <label for="city3">City:</label>
+                </td>
+                <td width="200" align="center">
+                    <input type="text" id="city3" size="15">
+                </td>
+                <td width="200" align="right">
+                    <label for="state3">State:</label>
+                </td>
+                <td width="100" align="center">
+                    <input type="text" id="state3" size="3">
+                </td>
+                <td width="200" align="right">
+                    <label for="zip3">Zip Code:</label>
+                </td>
+                <td width="200" align="center">
+                    <input type="text" id="zip3" size="10">
+                </td>
+            </tr>
+        </table>
+    </form>
+
+    <h2>方法4: 元のレイアウトを改善（labelとinputを分離）</h2>
+    <form action="" method="get">
+        <table border="1" width="600">
+            <tr>
+                <td width="200" align="right">
+                    <label for="firstname4">First Name:</label>
+                </td>
+                <td width="150">
+                    <input type="text" id="firstname4" size="15">
+                </td>
+                <td width="100" align="right">
+                    <label for="mi4">MI:</label>
+                </td>
+                <td width="50">
+                    <input type="text" id="mi4" size="3">
+                </td>
+                <td width="100" align="right">
+                    <label for="lastname4">Last Name:</label>
+                </td>
+                <td width="150">
+                    <input type="text" id="lastname4" size="15">
+                </td>
+            </tr>
+            <tr>
+                <td width="200" align="right">
+                    <label for="city4">City:</label>
+                </td>
+                <td width="150">
+                    <input type="text" id="city4" size="15">
+                </td>
+                <td width="100" align="right">
+                    <label for="state4">State:</label>
+                </td>
+                <td width="50">
+                    <input type="text" id="state4" size="3">
+                </td>
+                <td width="100" align="right">
+                    <label for="zip4">Zip Code:</label>
+                </td>
+                <td width="150">
+                    <input type="text" id="zip4" size="10">
+                </td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html> 

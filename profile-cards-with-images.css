@@ -1,0 +1,129 @@
+/* 全体のリセット */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ボディのスタイル */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    padding: 40px 20px;
+}
+
+/* コンテナのスタイル */
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* 見出しのスタイル */
+h1 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 40px;
+    text-align: left;
+    /* profile-cardと同じ開始位置に揃える */
+    margin-left: calc((100% - 600px) / 2);
+}
+
+/* プロフィールカードのコンテナ */
+.profile-cards {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+
+/* 個別のプロフィールカード */
+.profile-card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    width: 280px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* カードのホバー効果 */
+.profile-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* アバターセクション */
+.avatar-section {
+    height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+/* John Doeのアバター背景色 */
+.avatar-section.john {
+    background: linear-gradient(135deg, #4a90e2 0%, #357abd 100%);
+}
+
+/* Jane Doeのアバター背景色 */
+.avatar-section.jane {
+    background: linear-gradient(135deg, #50c878 0%, #3cb371 100%);
+}
+
+/* 画像アバターのスタイル */
+.avatar-image {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover; /* 画像の比率を保ちながらサイズ調整 */
+    border: 3px solid white; /* 白い枠線 */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+}
+
+/* 画像アバターのホバー効果 */
+.avatar-image:hover {
+    transform: scale(1.1);
+}
+
+/* カードの内容部分 */
+.card-content {
+    padding: 25px;
+}
+
+/* 名前のスタイル */
+.name {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+/* 職業のスタイル */
+.profession {
+    font-size: 1rem;
+    color: #666;
+    line-height: 1.4;
+}
+
+/* レスポンシブ対応（モバイル端末用） */
+@media (max-width: 768px) {
+    .profile-cards {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .profile-card {
+        width: 100%;
+        max-width: 320px;
+    }
+    
+    h1 {
+        text-align: center;
+        font-size: 1.8rem;
+        margin-left: 0; /* モバイルでは中央揃え */
+    }
+} 

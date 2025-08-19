@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML table</title>
+</head>
+
+<body>
+    <!-- 
+        there is a components of the table
+        <table></table> create a structure of the table
+        <tr> define your table rows
+        <th> define as a table heading (column)
+        <td> define as a table date
+            border- make some line for the table
+            width- you can adjuss the size of the table.
+            align- you can change the alignment of text either left, right and center.
+    
+    
+    -->
+    <h2>Basic Structure of table</h2>
+    <table border="1" width="300">
+        <tr>
+            <td>10</td>
+            <td>20</td>
+            <td>30</td>
+        </tr>
+        <tr>
+            <td>40</td>
+            <td>50</td>
+            <td>60</td0>
+        </tr>
+        <tr>
+            <td>70</td>
+            <td>80</td>
+            <td>90</td>
+        </tr>
+    </table>
+
+    <h2>Table with Table Header</h2>
+    <table border="1" width="500">
+        <tr>
+            <th>First Name:</th>
+            <th>Last Name:</th>
+            <th>Email Address</th>
+        </tr>
+        <tr align="center">
+            <td>Jackie</td>
+            <td>Chan</td>
+            <td>Jack@email.com</td>
+        </tr>
+        <tr align="center">
+            <td>Tom</td>
+            <td>Cruise</td>
+            <td>Tom@email.com</td>
+        </tr>
+        <tr align="center">
+            <td>Toni</td>
+            <td>Ga</td>
+            <td>Tomi@gamil.com</td>
+        </tr>
+    </table>
+
+    <h2>Table with Colspan</h2>
+    <table border="1" width="500px">
+        <tr>
+            <th></th>
+            <th>9am</th>
+            <th>10am</th>
+            <th>11am</th>
+            <th>12am</th>
+        </tr>
+        <tr>
+            <th>Monday</th>
+            <td colspan="2">Math</td>
+            <td>Science</td>
+            <td>English</td>
+        </tr>
+        <tr>
+            <th>Tuesday</th>
+            <td colspan="3">Sports</td>
+            <td>Music</td>
+        </tr>
+    </table>
+
+    <h2>Table with Rowspan</h2>
+    <table border="1" width="500">
+        <tr>
+            <th></th>
+            <th>ABC</th>
+            <th>CNN</th>
+            <th>BCC</th>
+        </tr>
+        <tr>
+            <th>6:00-7:00</th>
+            <td rowspan="2">Comedy</td>
+            <td>Acton</td>
+            <td>Drama</td>
+        </tr>
+        <tr>
+            <th>7:00-8:00</th>
+            <td>Horror</td>
+            <td>New</td>
+        </tr>
+    </table>
+
+    <h2>Modern Table</h2>
+    <table border="1" width="500">
+        <thead>
+            <tr>
+                <th>First Name</th>
+                <th>Last Name</th>
+                <th>Email Address</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr align="center">
+                <td>David</td>
+                <td>Joe</td>
+                <td>David@rmail.com</td>
+            </tr>
+            <tr align="center">
+                <td>Angelina</td>
+                <td>Curtis</td>
+                <td>Angel@email.com</td>
+            </tr>
+            <tr align="center">
+                <td>George</td>
+                <td>Aderson</td>
+                <td>George@email.com</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <th colspan="3">List of Employee</th>
+        </tfoot>
+    </table>
+
+
+
+
+</body>
+
+</html>
